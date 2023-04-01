@@ -4,7 +4,7 @@
 Структура документации
 
 Документация разбита на несколько разделов:
-- [Files](https://github.com/MiraiInternational/Task_Sheduller/wiki/_new): Список файлов, используемых в приложении.
+- [Files](https://github.com/MiraiInternational/Task_Sheduller/wiki/Files): Список файлов, используемых в приложении.
 - Namespaces: Список пространств имен, используемых в приложении.
 - Classes: Список классов, используемых в приложении.
 - Files members: Список членов, определенных в каждом файле.
