@@ -5,8 +5,8 @@
 
 Документация разбита на несколько разделов:
 - Установка приложения: Всё что нужно для начала работы.
-- [Краткое руководство пользователя](https://github.com/MiraiInternational/Task_Scheduler/wiki/Руководство-по-использованию-приложения): Список классов, используемых в приложении.
-- [Руководство для разработчиков](https://github.com/MiraiInternational/Task_Scheduler/wiki/Руководство-по-использованию-приложения): Список классов, используемых в приложении.
+- [Краткое руководство пользователя](https://github.com/MiraiInternational/Task_Scheduler/wiki/Руководство-по-использованию-приложения).
+- [Руководство для разработчиков](https://github.com/MiraiInternational/Task_Scheduler/tree/main/Doc).
 
 # **Установка приложения**
 Для установки нужно тыкнуть [сюда](https://drive.google.com/uc?export=download&id=1dV7BXy9H6OPRmapSI2rA0NRvD986f6Z2) 
