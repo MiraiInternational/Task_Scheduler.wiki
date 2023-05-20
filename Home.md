@@ -8,4 +8,4 @@
 - [Краткое руководство пользователя](https://github.com/MiraiInternational/Task_Scheduler/wiki/Руководство-по-использованию-приложения): Список классов, используемых в приложении.
 
 # **Установка приложения**
-Для установки нужно тыкнуть сюда 
+Для установки нужно тыкнуть [сюда](https://drive.google.com/uc?export=download&id=1dV7BXy9H6OPRmapSI2rA0NRvD986f6Z2) 
